@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.0/acelink-12.apk",
-  "sha256": "cdca6fe37e9d864751b26bf1c2642f50d06bcb2b975811c169bede03e6b52403",
-  "sizeBytes": 4166427,
-  "publishedAt": "2026-12-06T06:26:13Z",
-  "notes": "New TV guide: what's on now and next on Home, in the player and on a new TV Guide screen."
+  "versionCode": 13,
+  "versionName": "0.3.1",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.1/acelink-13.apk",
+  "sha256": "c3a1d9cd70b3f05b435a0dbdac823eff2a955aaa66817cb62ff7d22ed2848185",
+  "sizeBytes": 4231435,
+  "publishedAt": "2026-12-06T13:59:58Z",
+  "notes": "beIN guides (incl. Turkey), logos for renamed channels, SVG logos, No logo option, fixes for frozen playback and Georgian guides"
 }
