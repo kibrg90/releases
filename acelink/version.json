@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.8",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.2.8/acelink-10.apk",
-  "sha256": "7241262977a3741494be5ffb145c99c1156232cf3bdd6f18d6048e7b485ad005",
-  "sizeBytes": 4077074,
-  "publishedAt": "2026-11-13T06:38:46Z",
-  "notes": "Fix"
+  "versionCode": 11,
+  "versionName": "0.2.9",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.2.9/acelink-11.apk",
+  "sha256": "70ed7edb543396b37d30af57ea902f8f17d19f3055ff0759e6f898ca4d8066e6",
+  "sizeBytes": 4009456,
+  "publishedAt": "2026-12-06T02:19:15Z",
+  "notes": "Channels that loaded forever now open in AceStream automatically; faster, steadier playback."
 }
