@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.9",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.2.9/acelink-11.apk",
-  "sha256": "70ed7edb543396b37d30af57ea902f8f17d19f3055ff0759e6f898ca4d8066e6",
-  "sizeBytes": 4009456,
-  "publishedAt": "2026-12-06T02:19:15Z",
-  "notes": "Channels that loaded forever now open in AceStream automatically; faster, steadier playback."
+  "versionCode": 12,
+  "versionName": "0.3.0",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.0/acelink-12.apk",
+  "sha256": "cdca6fe37e9d864751b26bf1c2642f50d06bcb2b975811c169bede03e6b52403",
+  "sizeBytes": 4166427,
+  "publishedAt": "2026-12-06T06:26:13Z",
+  "notes": "New TV guide: what's on now and next on Home, in the player and on a new TV Guide screen."
 }
