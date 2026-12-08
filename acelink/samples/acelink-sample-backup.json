@@ -1,0 +1,516 @@
+{
+    "version": 2,
+    "exportedAt": 1796701693573,
+    "appVersion": "0.3.2",
+    "settings": {
+        "engineHost": "127.0.0.1",
+        "enginePort": 6878,
+        "playbackMode": "EMBEDDED",
+        "autoPlay": false,
+        "autoPlayOnSelect": false,
+        "checkStatusOnRefresh": true,
+        "filterAdult": true,
+        "autoFailover": false,
+        "guideEnabled": true
+    },
+    "sources": [
+        {
+            "label": "pimpletv.ru",
+            "uri": "https://pimpletv.ru",
+            "driverType": "HTML_PAGE",
+            "lastScraped": 1785216800976
+        },
+        {
+            "label": "acestreamid.com",
+            "uri": "https://acestreamid.com",
+            "driverType": "HTML_PAGE",
+            "lastScraped": 1785216626652
+        },
+        {
+            "label": "livetv901.me",
+            "uri": "https://livetv901.me/enx/",
+            "driverType": "HTML_PAGE",
+            "lastScraped": 1785216880105
+        },
+        {
+            "label": "Спорт HD",
+            "uri": "acestream://bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1786815829171
+        },
+        {
+            "label": "b28db77c5084da7993395d77df96c30bb134f0a9",
+            "uri": "acestream://b28db77c5084da7993395d77df96c30bb134f0a9",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1787415572524
+        },
+        {
+            "label": "Setanta Sports 1 HD",
+            "uri": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1788105907330
+        },
+        {
+            "label": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+            "uri": "acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1788115621253
+        },
+        {
+            "label": "Матч! Футбол 2",
+            "uri": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1796569925612
+        },
+        {
+            "label": "Матч! Футбол 3",
+            "uri": "acestream://b6baa046075d82da300fc1b16de96067a8b9540e",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1796569925612
+        },
+        {
+            "label": "Setanta Sports 2",
+            "uri": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1796569925612
+        },
+        {
+            "label": "Sky Sports Premier League",
+            "uri": "acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1796569925612
+        },
+        {
+            "label": "Premier Sports 2",
+            "uri": "acestream://4903ca695edb64bc72ae29eb85a5333ba0139537",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1796569925612
+        },
+        {
+            "label": "ESPN",
+            "uri": "acestream://4b4907de51ec11087d4bed5876f2a0c68264f442",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1796569925612
+        }
+    ],
+    "channels": [
+        {
+            "id": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+            "name": "BT Sport 1 [UK]",
+            "group": "Sports",
+            "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
+            "tvgId": null,
+            "sourceUri": "https://acestreamid.com",
+            "backupIds": [
+                "9135acdea5f7a0779ab0471b14b98486a91497af"
+            ],
+            "isFavorite": false,
+            "totalWatchedMs": 5868,
+            "lastPlayedAt": 1782436834936
+        },
+        {
+            "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+            "name": "Sky Sports 1 uk",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/9onSfMi.png",
+            "tvgId": null,
+            "sourceUri": "https://acestreamid.com",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+            "name": "Матч Премьер",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/GQPyHYK.png",
+            "tvgId": null,
+            "sourceUri": "https://acestreamid.com",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": 1796540087056
+        },
+        {
+            "id": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+            "name": "Eurosport 2",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/f56dHgR.png",
+            "tvgId": null,
+            "sourceUri": "https://acestreamid.com",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+            "name": "BT Sport ESPN",
+            "group": "Sports",
+            "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
+            "tvgId": null,
+            "sourceUri": "https://acestreamid.com",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
+            "name": "Pimple TV",
+            "group": "Sports",
+            "logoUrl": "acelink:no-logo",
+            "tvgId": null,
+            "sourceUri": "acestream://bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 6622262,
+            "lastPlayedAt": 1796539363769
+        },
+        {
+            "id": "b28db77c5084da7993395d77df96c30bb134f0a9",
+            "name": "Матч! Футбол 1 ( original ) [RU]",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/XS2BB02.png",
+            "tvgId": null,
+            "sourceUri": "acestream://b28db77c5084da7993395d77df96c30bb134f0a9",
+            "backupIds": [],
+            "isFavorite": true,
+            "totalWatchedMs": 1713,
+            "lastPlayedAt": 1796539297051
+        },
+        {
+            "id": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+            "name": "Setanta Sports 1 HD",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/8ANUZAu.png",
+            "tvgId": null,
+            "sourceUri": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+            "backupIds": [],
+            "isFavorite": true,
+            "totalWatchedMs": 188680,
+            "lastPlayedAt": 1796577951754
+        },
+        {
+            "id": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+            "name": "Матч! ТВ HD [RU]",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/iKZvKyP.png",
+            "tvgId": null,
+            "sourceUri": "acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+            "backupIds": [],
+            "isFavorite": true,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": 1796539183244
+        },
+        {
+            "id": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "name": "Матч! Футбол 2",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/WhdGfSo.png",
+            "tvgId": null,
+            "sourceUri": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 15138,
+            "lastPlayedAt": 1796693427046
+        },
+        {
+            "id": "b6baa046075d82da300fc1b16de96067a8b9540e",
+            "name": "Матч! Футбол 3",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/P2ReH1u.png",
+            "tvgId": null,
+            "sourceUri": "acestream://b6baa046075d82da300fc1b16de96067a8b9540e",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+            "name": "Setanta Sports 2",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/NOBACb6.png",
+            "tvgId": null,
+            "sourceUri": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+            "name": "Sky Sports Premier League",
+            "group": "Sports",
+            "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png",
+            "tvgId": null,
+            "sourceUri": "acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+            "name": "Premier Sports 2",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/Fx1n84p.png",
+            "tvgId": null,
+            "sourceUri": "acestream://4903ca695edb64bc72ae29eb85a5333ba0139537",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "4b4907de51ec11087d4bed5876f2a0c68264f442",
+            "name": "ESPN",
+            "group": "Sports",
+            "logoUrl": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+            "tvgId": null,
+            "sourceUri": "acestream://4b4907de51ec11087d4bed5876f2a0c68264f442",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 4599,
+            "lastPlayedAt": 1796693390809
+        }
+    ],
+    "epgLinks": [
+        {
+            "channelId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+            "providerId": "matchtv",
+            "externalId": "premier",
+            "guideName": "Матч Премьер",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+            "providerId": "epgpw",
+            "externalId": "6208",
+            "guideName": "Матч Премьер",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+            "providerId": "matchtv",
+            "externalId": "matchtv",
+            "guideName": "Матч ТВ",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "b28db77c5084da7993395d77df96c30bb134f0a9",
+            "providerId": "epgpw",
+            "externalId": "6152",
+            "guideName": "Матч! Футбол 1",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "providerId": "epgpw",
+            "externalId": "6150",
+            "guideName": "Матч! Футбол 2",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "b6baa046075d82da300fc1b16de96067a8b9540e",
+            "providerId": "epgpw",
+            "externalId": "6151",
+            "guideName": "Матч! Футбол 3",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+            "providerId": "epgpw",
+            "externalId": "6958",
+            "guideName": "Sky Sports Premier League HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+            "providerId": "epgpw",
+            "externalId": "219104",
+            "guideName": "Premier Sports 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+            "providerId": "epgpw",
+            "externalId": "62234",
+            "guideName": "Setanta Sports 2 KZ",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "4b4907de51ec11087d4bed5876f2a0c68264f442",
+            "providerId": "epgpw",
+            "externalId": "408636",
+            "guideName": "ESPN [US]",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+            "providerId": "movistar",
+            "externalId": "ESP",
+            "guideName": "Eurosport 1",
+            "state": "REJECTED",
+            "rank": 100,
+            "confidence": "RELAXED"
+        },
+        {
+            "channelId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+            "providerId": "epgpw",
+            "externalId": "400477",
+            "guideName": "TNT Sports 1 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+            "providerId": "epgpw",
+            "externalId": "400478",
+            "guideName": "TNT Sports 4 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+            "providerId": "epgpw",
+            "externalId": "62227",
+            "guideName": "Setanta Sports 1 KZ",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+            "providerId": "epgpw",
+            "externalId": "7673",
+            "guideName": "Sky Sports Main Event HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+            "providerId": "magticom",
+            "externalId": "217",
+            "guideName": "Eurosport 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "MANUAL"
+        },
+        {
+            "channelId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+            "providerId": "epgpw",
+            "externalId": "44879",
+            "guideName": "Eurosport 2",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+            "providerId": "sky",
+            "externalId": "1096",
+            "guideName": "Sky Sports Premier League",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+            "providerId": "file:epgshare",
+            "externalId": "Sky.Sports.Premier.League.HD.ie",
+            "guideName": "Sky Sports Premier League HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+            "providerId": "sky",
+            "externalId": "1193",
+            "guideName": "Premier Sports 2",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+            "providerId": "file:epgshare",
+            "externalId": "Premier.Sports.2.HD.ie",
+            "guideName": "Premier Sports 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "providerId": "matchtv",
+            "externalId": "futbol-2",
+            "guideName": "Футбол 2 | М! Максимум",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "providerId": "file:openepg-ru",
+            "externalId": "MatchFutbol2.ru",
+            "guideName": "Матч! Футбол 2.ru",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+            "providerId": "file:programtv",
+            "externalId": "1861",
+            "guideName": "Матч Премьер",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        },
+        {
+            "channelId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+            "providerId": "file:programtv",
+            "externalId": "1042",
+            "guideName": "Матч! Футбол 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "b6baa046075d82da300fc1b16de96067a8b9540e",
+            "providerId": "file:programtv",
+            "externalId": "1039",
+            "guideName": "Матч! Футбол 3",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "EXACT"
+        }
+    ]
+}
