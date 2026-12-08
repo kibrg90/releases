@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3.3",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.3/acelink-15.apk",
-  "sha256": "208693d18631a3cfd9416761c85f7e4e207ab7f5d87a13da8895184dea2b23db",
-  "sizeBytes": 4265015,
-  "publishedAt": "2026-12-08T03:38:30Z",
-  "notes": "Home in the side menu always opens Home; the menu starts on the screen you're on; Full schedule returns to the channel"
+  "versionCode": 16,
+  "versionName": "0.3.4",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.4/acelink-16.apk",
+  "sha256": "197fb2692b3a6077cca4a33bc762fe9b3aa3eff201280d52cd095724540a474a",
+  "sizeBytes": 4281403,
+  "publishedAt": "2026-12-08T15:04:11Z",
+  "notes": "Fixes crashes after adding a channel; a mirror id no longer creates a duplicate channel; import a backup file from anywhere"
 }
