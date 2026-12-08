@@ -30,6 +30,21 @@ adb install -r acelink-10.apk
 - Requires an on-device **AceStream engine** reachable at `127.0.0.1:6878`
   (install the AceStream app on the same device).
 
+## 📦 Sample library backup
+
+[`acelink/samples/acelink-sample-backup.json`](acelink/samples/acelink-sample-backup.json) is a
+complete AceLink backup (sources, channels, mirrors, bookmarks, TV-guide links and every
+setting), exported from a working Fire TV. Restore it to start from a ready library:
+
+```bash
+curl -LO https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-sample-backup.json
+adb push acelink-sample-backup.json /sdcard/Android/data/com.acelink.app/files/backups/
+```
+
+Then in AceLink: **Settings → Backup → Back up & restore → Refresh list**, pick the row, and
+choose **Merge into this device** or **Replace everything**. Needs AceLink 0.3.2 or newer
+(backup format v2).
+
 ## ✨ Features
 
 - **Add a source** — web-page URL, playlist URL, a bare host (`pimpletv.ru`), an M3U file, or a
