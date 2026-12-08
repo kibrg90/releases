@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.3.2",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.2/acelink-14.apk",
-  "sha256": "d3469ae3ffd0b7d7bc4c39d3dadf2eaa9d2751c452dad08ba5502eb09e0bdc3a",
-  "sizeBytes": 4265019,
-  "publishedAt": "2026-12-07T06:42:55Z",
-  "notes": "TV guide finds guides on its own (broadcaster APIs, guide files, epg.pw), new Channel Detail guide panel, Refresh button on the TV Guide screen"
+  "versionCode": 15,
+  "versionName": "0.3.3",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.3/acelink-15.apk",
+  "sha256": "208693d18631a3cfd9416761c85f7e4e207ab7f5d87a13da8895184dea2b23db",
+  "sizeBytes": 4265015,
+  "publishedAt": "2026-12-08T03:38:30Z",
+  "notes": "Home in the side menu always opens Home; the menu starts on the screen you're on; Full schedule returns to the channel"
 }
