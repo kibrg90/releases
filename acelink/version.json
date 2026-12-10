@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.6",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.6/acelink-18.apk",
-  "sha256": "9d411b790cf0843e53efdbf1fac0524b172b3c8882506d6a60fe504af39451de",
+  "versionCode": 19,
+  "versionName": "0.3.7",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.7/acelink-19.apk",
+  "sha256": "dc208cd6bb86997f71530d1f56e57e247106d9fc1849c0dc508fae032b267528",
   "sizeBytes": 4297819,
-  "publishedAt": "2026-12-10T06:19:29Z",
-  "notes": "Back up & restore: Import… can now download a backup from a web link (GitHub, Google Drive and Dropbox links work)."
+  "publishedAt": "2026-12-10T08:04:33Z",
+  "notes": "Backup import follows short links (tinyurl, bit.ly), forgives mistyped addresses, and tries http when https can't connect."
 }
