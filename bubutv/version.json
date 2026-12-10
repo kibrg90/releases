@@ -1,9 +1,9 @@
 {
-    "versionCode":  44,
-    "versionName":  "1.43",
-    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.43/bubutv-44.apk",
-    "sha256":  "c4ff2e75b832abf1a96ea3f0e27b73fabde8c1257ff8c756c745a7d7a8a550ed",
-    "sizeBytes":  9591236,
-    "publishedAt":  "2026-12-10T01:49:32Z",
-    "notes":  "Child lock: remote presses make fireworks while the cartoon keeps playing; a parent D-pad path plus the Admin PIN unlocks. PIN lockout is now capped at 60 seconds."
+    "versionCode":  45,
+    "versionName":  "1.44",
+    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.44/bubutv-45.apk",
+    "sha256":  "e0be1c39a0746b4e3233d2ebd7e7b73475aab17469bddd18df91b5f8628f721c",
+    "sizeBytes":  11126612,
+    "publishedAt":  "2026-12-10T03:23:03Z",
+    "notes":  "Child lock: cartoon trains and jets on the arrow keys, bigger fireworks, maze appears only after a press; fixes a crash on rapid remote presses."
 }
