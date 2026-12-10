@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "0.3.5",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.5/acelink-17.apk",
-  "sha256": "7d97fbb61602406ea914b957d77852fc9d5d5fc4ddfa8afab543088e837d6a68",
-  "sizeBytes": 4281431,
-  "publishedAt": "2026-12-09T10:26:56Z",
-  "notes": "Fixes the crash after importing a source, memory and stability fixes, logs kept after a crash"
+  "versionCode": 18,
+  "versionName": "0.3.6",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.6/acelink-18.apk",
+  "sha256": "9d411b790cf0843e53efdbf1fac0524b172b3c8882506d6a60fe504af39451de",
+  "sizeBytes": 4297819,
+  "publishedAt": "2026-12-10T06:19:29Z",
+  "notes": "Back up & restore: Import… can now download a backup from a web link (GitHub, Google Drive and Dropbox links work)."
 }
