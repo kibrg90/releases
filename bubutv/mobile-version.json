@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.30",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/bubutv-v1.42/bubutv-mobile-31.apk",
-  "sha256": "9492364b13bbcd76d27eaeb2bc9ebe91b1a9ca9b71e5110c8a7ed707bd42a620",
-  "sizeBytes": 3136005,
-  "publishedAt": "2026-11-09T01:58:48Z",
-  "notes": "TV 1.42 keeps focus rings visible in the Browse header and on show and movie detail pages. Mobile 1.30 is the companion build for this release."
+    "versionCode":  31,
+    "versionName":  "1.30",
+    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.43/bubutv-mobile-31.apk",
+    "sha256":  "adb534828c00129fc286827bf43e08097a5e5997bfbdeb6551a2f819f39bef79",
+    "sizeBytes":  3136005,
+    "publishedAt":  "2026-12-10T01:49:32Z",
+    "notes":  "Child lock: remote presses make fireworks while the cartoon keeps playing; a parent D-pad path plus the Admin PIN unlocks. PIN lockout is now capped at 60 seconds."
 }
