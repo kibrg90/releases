@@ -1,9 +1,9 @@
 {
     "versionCode":  31,
     "versionName":  "1.30",
-    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.44/bubutv-mobile-31.apk",
-    "sha256":  "47e62a27234feb17e299bb8e4aa11cdc1fae196fada30ef5ec8dcd3508aa0514",
+    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.45/bubutv-mobile-31.apk",
+    "sha256":  "53ef77bb12c78556a060c6573ff9337a5309ed2182669636e070d2cc904e2ee6",
     "sizeBytes":  3136005,
-    "publishedAt":  "2026-12-10T03:23:03Z",
-    "notes":  "Child lock: cartoon trains and jets on the arrow keys, bigger fireworks, maze appears only after a press; fixes a crash on rapid remote presses."
+    "publishedAt":  "2026-12-10T04:04:57Z",
+    "notes":  "Child lock: OK releases balloons, the maze walk restarts when the maze hides, and the PIN after the maze is now an optional setting (off by default)."
 }
