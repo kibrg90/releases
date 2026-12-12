@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "0.3.7",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.3.7/acelink-19.apk",
-  "sha256": "dc208cd6bb86997f71530d1f56e57e247106d9fc1849c0dc508fae032b267528",
-  "sizeBytes": 4297819,
-  "publishedAt": "2026-12-10T08:04:33Z",
-  "notes": "Backup import follows short links (tinyurl, bit.ly), forgives mistyped addresses, and tries http when https can't connect."
+  "versionCode": 20,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.4.0/acelink-20.apk",
+  "sha256": "f863d8dd358e06f970b1c0d0c9862ad1f71643ace9b6991eb339d4e185764cb1",
+  "sizeBytes": 5817536,
+  "publishedAt": "2026-12-12T19:02:10Z",
+  "notes": "Web Manager: manage your channels, sources, logos and TV guide from your phone (Settings → Web Manager)"
 }
