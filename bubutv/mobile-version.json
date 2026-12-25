@@ -1,9 +1,9 @@
 {
-    "versionCode":  32,
-    "versionName":  "1.31",
-    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.46/bubutv-mobile-32.apk",
-    "sha256":  "48a5550df8501a1e245070f8e0eac601ffeff6923950aec26ea1d2a5fe3051fe",
-    "sizeBytes":  3009501,
-    "publishedAt":  "2026-12-25T06:38:36Z",
-    "notes":  "Child lock now applies only to playback and clears when leaving the player; Home pauses playback instead of playing in the background. New rocket logo for the app icon, Fire TV banner and phone app."
+    "versionCode":  33,
+    "versionName":  "1.32",
+    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.47/bubutv-mobile-33.apk",
+    "sha256":  "7250262085dbf99243f871a3a902f14c7a7914d9e41e1d4bccd174a303082830",
+    "sizeBytes":  3025933,
+    "publishedAt":  "2026-12-25T17:20:10Z",
+    "notes":  "Playback times no longer touch the seek bar\u0027s focus ring. Phone: change each child\u0027s avatar under Setup, Child profiles."
 }
