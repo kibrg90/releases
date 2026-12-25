@@ -1,9 +1,9 @@
 {
-    "versionCode":  46,
-    "versionName":  "1.45",
-    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.45/bubutv-46.apk",
-    "sha256":  "d2acb84a0efc2579ecc9e6ec94feb10e23946be8480ef8fb0718172ef63e4147",
-    "sizeBytes":  11126612,
-    "publishedAt":  "2026-12-10T04:04:57Z",
-    "notes":  "Child lock: OK releases balloons, the maze walk restarts when the maze hides, and the PIN after the maze is now an optional setting (off by default)."
+    "versionCode":  47,
+    "versionName":  "1.46",
+    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.46/bubutv-47.apk",
+    "sha256":  "a749462c09b6793e1b024d2e3ff77fc1026202951544611f3bf3fae57a1c2704",
+    "sizeBytes":  11012852,
+    "publishedAt":  "2026-12-25T06:38:36Z",
+    "notes":  "Child lock now applies only to playback and clears when leaving the player; Home pauses playback instead of playing in the background. New rocket logo for the app icon, Fire TV banner and phone app."
 }
