@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.2",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.4.2/acelink-22.apk",
-  "sha256": "2b33fe78ca2722f5faaf31e4fe8f553f156583dc6e479669f0533b9f7cff8e46",
+  "versionCode": 23,
+  "versionName": "0.4.3",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.4.3/acelink-23.apk",
+  "sha256": "325ebc05b7b49d43bada1532e2e54ccfe18f757be15dc0c92eb93d473d019165",
   "sizeBytes": 6278931,
-  "publishedAt": "2026-12-25T11:42:08Z",
-  "notes": "Guide fixes from review: crash reports send only site names, guide files read in halves when too big, no guide downloads while playing."
+  "publishedAt": "2026-12-25T17:37:22Z",
+  "notes": "Remote engine: play from an AceStream engine on your PC or server (Settings → Engine → Remote / Automatic)."
 }
