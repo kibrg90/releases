@@ -1,0 +1,10 @@
+{
+  "version": "1.4",
+  "platform": "windows",
+  "url": "https://github.com/kibrg90/releases/releases/download/dupecleaner-v1.4/dupecleaner-windows.exe",
+  "sha256": "6022e6ffe112263d93a5d273c6f5689a5115312d595b3babbc8d9a3dbdb7002e",
+  "sizeBytes": 13262534,
+  "commit": "42a29bf6fa0074a836bcbe8841eaeac7a517ff48",
+  "publishedAt": "2026-12-25T23:49:27Z",
+  "notes": "Disk Usage updates in place after Move/Delete; faster scans; link-safe; safer recovery journal"
+}
