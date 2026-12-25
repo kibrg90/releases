@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "0.4.1",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.4.1/acelink-21.apk",
-  "sha256": "6d1bc50c3cc5c35b78d85e7b70d23cbef5767c36b5dd35ed2607ca1dc2749d8a",
+  "versionCode": 22,
+  "versionName": "0.4.2",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.4.2/acelink-22.apk",
+  "sha256": "2b33fe78ca2722f5faaf31e4fe8f553f156583dc6e479669f0533b9f7cff8e46",
   "sizeBytes": 6278931,
-  "publishedAt": "2026-12-25T06:25:31Z",
-  "notes": "Fixes the lag and crash with the TV guide on; crash reports now reach the developer"
+  "publishedAt": "2026-12-25T11:42:08Z",
+  "notes": "Guide fixes from review: crash reports send only site names, guide files read in halves when too big, no guide downloads while playing."
 }
