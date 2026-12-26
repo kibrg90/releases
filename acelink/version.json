@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.3",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.4.3/acelink-23.apk",
-  "sha256": "325ebc05b7b49d43bada1532e2e54ccfe18f757be15dc0c92eb93d473d019165",
-  "sizeBytes": 6278931,
-  "publishedAt": "2026-12-25T17:37:22Z",
-  "notes": "Remote engine: play from an AceStream engine on your PC or server (Settings → Engine → Remote / Automatic)."
+  "versionCode": 24,
+  "versionName": "0.5.0",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.5.0/acelink-24.apk",
+  "sha256": "30f05ed0c07cd4513449bd122980711b38f33f31be1018b02dd0a5434760f91e",
+  "sizeBytes": 6364323,
+  "publishedAt": "2026-12-26T05:11:48Z",
+  "notes": "Channel packs: import ready-made channels (logos, categories, TV guide) from a file or link, on the TV or in the Web Manager."
 }
