@@ -1,0 +1,50 @@
+{
+  "format": "acelink-channel-pack",
+  "version": 1,
+  "name": "Haik's channels (Armenian)",
+  "description": "Channels checked stable on 2026-12-25.",
+  "author": "Haik",
+  "createdAt": "2026-12-25T00:00:00Z",
+  "channels": [
+    {
+      "id": "9ac93dc778c1fe02730b450a612d3e1dfa2edd84",
+      "name": "Amga",
+      "categories": [
+        "General TV"
+      ],
+      "language": "hye"
+    },
+    {
+      "id": "5dfab13e5fce269848daffbf4d629f3607779fd2",
+      "name": "ARTN TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "hye"
+    },
+    {
+      "id": "a1e738f42dd753adb29fe474135bc14e61f1e509",
+      "name": "USArmenia",
+      "categories": [
+        "General TV"
+      ],
+      "language": "hye"
+    },
+    {
+      "id": "d568bd09893f14d069d489de12f8ad403f09b570",
+      "name": "Շանթ (Shant)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "hye"
+    },
+    {
+      "id": "5101d3f9164f26c56945ae8b84e76c89c049f204",
+      "name": "Նոր Հայաստան",
+      "categories": [
+        "News"
+      ],
+      "language": "hye"
+    }
+  ]
+}

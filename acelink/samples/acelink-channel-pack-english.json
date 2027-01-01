@@ -1,0 +1,362 @@
+{
+  "format": "acelink-channel-pack",
+  "version": 1,
+  "name": "Haik's channels (English)",
+  "description": "Channels checked stable on 2026-12-25.",
+  "author": "Haik",
+  "createdAt": "2026-12-25T00:00:00Z",
+  "channels": [
+    {
+      "id": "03de3f4b3a30bf21d7a48247ccad9f50f71267c5",
+      "name": "Atlanta Channel",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "e76e107e97ee470026c23f2a7497a9f0183169b8",
+      "name": "Atlanta Channel",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "836c0a20f556285c97b51aa9dd0969ebf84f1423",
+      "name": "Beach TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "1419c89490fa2c370ef08bbff25325ee92e7af10",
+      "name": "Beach TV - 30A",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "1b87aff8f2de8acd39f73be127c76fc0c9663b95",
+      "name": "Beach TV - Panama City",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "6a90369234612b32ecb02e647664f8f440963a52",
+      "name": "Beach TV - Pawleys Island",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "ebaaf295b46e8a19a28d08d37e6fa120e009c429",
+      "name": "Biz TV HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "17e5f1ed87736291251c82f070aced9e951cac14",
+      "name": "Christian Youth Channel (US)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "f721586ea3a5b613bf27e44a3587aa295369af9e",
+      "name": "Elbeshara Tv",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "72693e0830d9f6bf5ffb548eb7715dba58150b7f",
+      "name": "IIPC TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "fe24764b766b7e2a15a0f1cf05f002047e2e8384",
+      "name": "IIPC TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "8ce7a1e42fef498f716adee8001e5795613b5e08",
+      "name": "India Today",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "ff527847012a1d81a6433b96b60ac1b87b9ef2dc",
+      "name": "Kanshi TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "c0cc1fad0de9eb1cc9a35302c5a9954164ef46e5",
+      "name": "Key TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "dec1d99fc55481e22535a483120513c05b38268b",
+      "name": "NOTV 41 New Orleans - LA Louisiana",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "811cc034a76a92e166d8b1a80b9175c87e3c0e76",
+      "name": "NRB Network",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "fea7ae5a433c414351edee678f3ec1ca34b87aa2",
+      "name": "PBC Tapesh TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "05be2db26060a7ce25796e0e776d9fbda2696582",
+      "name": "AMG TV",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "e4582d9e880b0f9d45618211777649020b418eef",
+      "name": "NTV Newfoundland",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "5f813d5d0a989159d798d96a5bf4803185b8e983",
+      "name": "US: WHITE PLAINS COMMUNITY MEDIA",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "beec86ab1b0a1b90ad4f3dc0ad6e70019cf5e23b",
+      "name": "White Plains Community Media",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "8100e30ce46e100268f0f2e7aaf96ebba917a333",
+      "name": "Afrobeats",
+      "categories": [
+        "Music"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "b2a5d12d2cd83b5c007c51269796e1e449ed0a71",
+      "name": "Afrobeats (New!)",
+      "categories": [
+        "Music"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "3084c39bee0a87f7734854d5ff922a4b438e5986",
+      "name": "V2BEAT TV",
+      "categories": [
+        "Music"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "42e153582b77d853549d51ec9719d2b96ff50beb",
+      "name": "Bloomberg TV Asia Live Event",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "8066e951f4bacefd5f96f36d1698a9470853c477",
+      "name": "Bloomberg TV Australia",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "7a69feda287f510dcd0fc8c9fe7a69f7740cb8a0",
+      "name": "Bloomberg TV EMEA Live Event",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "2bf6de051bc2f7d1877040a58f75fbfb5e0fbf81",
+      "name": "Bloomberg TV USA Politics Live Event",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "af9d2ef0ea35ba012016008e6e67b5e27105253c",
+      "name": "Bloomberg USA EN",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "6acf25202aa0e875725938fe4e39fc192ba9a70a",
+      "name": "Bloomberg USA EN",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "705deb1eb41c65297d1bd23314657f7032504b12",
+      "name": "CNA HD",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "012e6de57a736011f88cc4abbbb060bd58ccfd00",
+      "name": "Sky News Extra 3",
+      "categories": [
+        "News"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "dae10a6675f513deced43ad0c36b203143c40be0",
+      "name": "Al Horreya TV",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "c72b58b04200310fc6056ef1c4a0bdaa941335d8",
+      "name": "Alkarma TV Australia",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "803b71d854699893118bf858039bcbffed7921df",
+      "name": "Alkarma TV Middle East",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "b5de694ea0ee1fb0e46d7272cd14bf51fe3187da",
+      "name": "Alkarma TV North America & Canada",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "c1f451c37cb66004349376672d7caddb042aab33",
+      "name": "Alkarma TV Praise",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "a796cd13361f00987c2b7afe420f6dc4c2f5f1d9",
+      "name": "Alkarma TV Talmaza (Discipleship)",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "7e76f955fb3134645b9e91713acab608d4267608",
+      "name": "Alkarma TV Youth & English",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "cafc1b8c9f373748fe411b457e9b1fcfb1dec27a",
+      "name": "Christian Youth Channel",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "98c1d555bdb0a0e5019185d2560451dd2e945cf6",
+      "name": "Christian Youth Channel",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "7ad72e9b796aa41784647c15e8d1ceb0cb8d0913",
+      "name": "CSat (US)",
+      "categories": [
+        "Religion"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "a3ace86beb08a1ad92a202a48cf770ff5fe683c3",
+      "name": "The Shopping Channel",
+      "categories": [
+        "Teleshop"
+      ],
+      "language": "eng"
+    },
+    {
+      "id": "a0aeafdf813e591f9992ec3961db76df90748c21",
+      "name": "THE SHOPPING CHANNEL",
+      "categories": [
+        "Teleshop"
+      ],
+      "language": "eng"
+    }
+  ]
+}

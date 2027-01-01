@@ -6,7 +6,7 @@ returns a playlist, or a direct `acestream://` link — and it scrapes the chann
 them via the on-device AceStream engine, and gives you a clean, D-pad-navigable channel grid you
 can play with one click.
 
-> This repository hosts **public release downloads only**. The source code lives in a separate
+> This repository hosts **public releases and sample files**. The source code lives in a separate
 > private repository.
 
 ## 📥 Download
@@ -30,9 +30,21 @@ adb install -r acelink-10.apk
 - Requires an on-device **AceStream engine** reachable at `127.0.0.1:6878`
   (install the AceStream app on the same device).
 
+## Channel packs
+
+In AceLink or the Web Manager, open **Sources → Import channel pack** and paste the link
+for the pack you want. The full pack includes all three languages.
+
+| Raw JSON | Channels |
+|---|---:|
+| [All languages](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack.json) | 357 |
+| [Armenian](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-armenian.json) | 5 |
+| [English](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-english.json) | 44 |
+| [Russian](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-russian.json) | 308 |
+
 ## 📦 Sample library backup
 
-[`acelink/samples/acelink-sample-backup.json`](acelink/samples/acelink-sample-backup.json) is a
+[`acelink/samples/acelink-sample-backup.json`](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-sample-backup.json) is a
 complete AceLink backup (sources, channels, mirrors, bookmarks, TV-guide links and every
 setting), exported from a working Fire TV. Restore it to start from a ready library:
 

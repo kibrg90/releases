@@ -1,0 +1,2474 @@
+{
+  "format": "acelink-channel-pack",
+  "version": 1,
+  "name": "Haik's channels (Russian)",
+  "description": "Channels checked stable on 2026-12-25.",
+  "author": "Haik",
+  "createdAt": "2026-12-25T00:00:00Z",
+  "channels": [
+    {
+      "id": "4326cb056ec172c0d9958cd44535045723b66068",
+      "name": "Animal Planet HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1daa76849a31201ea22c3c4cbdd4b4afc1c45f14",
+      "name": "Da Vinci [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b85a8f5825dc7fca3e8046af445bb776541b8bd0",
+      "name": "Dikaya Rybalka HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ac7762efa1c33ece2dd0e97abe1e9149e3ddafc6",
+      "name": "Fashion TV HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "88e804faf482b3caa0a680c931bdd1578c4bfbee",
+      "name": "H2 HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b5e4d600404702a7d50e01e64f82ea1d26b68f63",
+      "name": "History HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5347a5417c376ac10cdf9c1a3a26eadbe76c280a",
+      "name": "Nat Geo Wild HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3a08c5a973e162429910f441bf8aa45b24d667e0",
+      "name": "National Geographic HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "192ca66e1e39bec710e286780c49bcc432258636",
+      "name": "Viasat Explore [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "05a4d3a925f74cd093dfe2313617a97d1b74c6ab",
+      "name": "Viasat History [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "2128074a1ebba9d320b148d25001b356f1057dda",
+      "name": "Viasat Nature [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "0d59f0292f9e5569f4dff50ac4c3c89913b32a7a",
+      "name": "Viasat Nature/History HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f447fd2d80144d645efb7f1713c52bf1f8263601",
+      "name": "Бобёр",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a08d6982bbc96053fd5957fe219b2aa9da2b8dbe",
+      "name": "Время",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4f3037f55f54cf2417a6d6847adc5095537f9e83",
+      "name": "Глазами туриста HD [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "60be2844e3529fd7c550f3118f7c4a54e772647e",
+      "name": "Доктор",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "742a7dcb56d9c83123526e20c46b02bb2dc30041",
+      "name": "Еда",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3e622b444d7cc8b0424535510d7ecdbafe61bf8a",
+      "name": "Живая Планета",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b0ecbeeb8ce7bb65cd3ee911b44084976b259549",
+      "name": "Живая планета [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "fccd5e7ff7469f38dea15ac0d396034c81bd0e4d",
+      "name": "Загородная жизнь [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "33d0a8be4195259a9d2e341bcd62123cd7a903fd",
+      "name": "Здоровое ТВ [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "85b7e8139b6adb9016c51685b90478afdad492e5",
+      "name": "История",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "16201468d380dafc1921287db09289dc83d688c0",
+      "name": "Кто есть кто [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f57378901dec9cb1d110f3893f355becb6cae39d",
+      "name": "НАНО [RU]",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8225eed3ae9c653323ff7923faad9118fd8c62c8",
+      "name": "Оружие",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1c4b8087c478b90f25e64fd1e8067bfc277f93b1",
+      "name": "Поехали!",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "45f240a2741c3e6168d05f6fa75d5ad3cfb56dee",
+      "name": "Телекафе",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d5ba721d5aa10741abcc2996841dc88810ab33a1",
+      "name": "Телепутешествия",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "02e2fa4e81c65292d1f474cea3007d566c86c914",
+      "name": "Техно 24",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f6af680eb30acd15a9d8e75821ca28bc23280b6b",
+      "name": "ТНВ Планета",
+      "categories": [
+        "Docs"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7885d6f543e62d3baff8a5d5954f61ef2aa32b1b",
+      "name": "1 Перший міський Кривий Ріг",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a41e6ef66ddcfdc1d30d92a3305bd7993ab56988",
+      "name": "12 канал (Омск)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "0bd73c0a18a61d4517b63de0fd3d095142f637b6",
+      "name": "33 канал (Хмельницький)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5e38456d774827e7312b7eabdde388532a3dfec9",
+      "name": "BCU Russian HD [RU]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "05fe94b726e99b1dd548013bd281980f9f27b617",
+      "name": "BCU Stars HD [RU]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d8102dca1305b010d9955752b3b93bffc774e271",
+      "name": "CGTN-Русский",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "cd421b221ef7bae31a599542cd9c061fc66b30aa",
+      "name": "Dikaya Okhota HD [RU]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "74a1634a8fe44e5058c865d4de63cde90b14f107",
+      "name": "HD Life [RU]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8e7aa75e97d8fe3fd9c00c83137887064e250aa2",
+      "name": "MTRK",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ddab8dd128c4d763d18cd48a074baf1229b1a5bc",
+      "name": "RENOME Одесса",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "88648525530fb0c998b9f0aba934b6c0be8f0cd4",
+      "name": "RT Д HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d2cde88938c65ed47edc9f4129704aeb0a75ab3b",
+      "name": "RU: UNIVER TV",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "12bce15b1d234dc9b915aa780369b5408d488e40",
+      "name": "Univer TV (Казань)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b883cf8304107c9f9a355078aa7f9f9ae245f846",
+      "name": "Аверс",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4b67e767c5a7dd3968f6cd2fb95d31c7dbf249e2",
+      "name": "Аверс (Луцьк)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9d817d45d978c31ee7aa815911d82c12aef1a597",
+      "name": "Аверс ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d1ff1618898d1cd3269841ee9c7e6e2b76f405fa",
+      "name": "АИСТ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "00bb1a921cd553451a288c2dcc9f797a712631f4",
+      "name": "Аист ТВ (Иркутск)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e8ef040b6346af672cafb15cf8b2c9714fee45d3",
+      "name": "Алмазный край HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4aca5bed31375f847c7476cbee6abefcf5b90439",
+      "name": "Архыз 24",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6ab92037e51d416d1926e507c547071030b36720",
+      "name": "Астрахань 24 HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c7b4154c3ba6a25840d9a976c6b0d55275b2090e",
+      "name": "Астрахань.Ru HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7b8b4b1f1946bf3dcc40837ca1ee45811f681a08",
+      "name": "Астрахань.Ru TV +1",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "acbadc7db7ab4f79a30892901c147415cfb3212c",
+      "name": "Астрахань.Ru TV +1",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "0081e706bc1abf0412ad930377b6cb3c01f513aa",
+      "name": "Аэропорт Дюссельдорфа 1 [R]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "2570e4e2d3ca7efc81c4fd53aec3439221a6f678",
+      "name": "Аэропорт Дюссельдорфа 2",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "788ac632b553d103fe8ef2cd58e5ef97f300af96",
+      "name": "Белгород 24",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6019512392cd7316a5362e275966779bf9011fee",
+      "name": "Блокбастер HD [RU]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3fa509c79e55426a84e560fb84bbd07ada7d035c",
+      "name": "Большая Азия HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "264945dbdf80997e40f05e6bc28d85fbb3bed7e9",
+      "name": "Большой эфир",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a8d42f73c2ca16fdff79710570bca91210e0b288",
+      "name": "Вместе РФ HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "75dc7c4537f2e67a3c5472beabc4dd22a81a2ff3",
+      "name": "Германия - Uhu 2",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a3344043ede75346bd3aa733e7c75ded228482d0",
+      "name": "Губерния (Самара)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4906294a1710170fe1c914a74ef94146d8c23918",
+      "name": "Дагестан",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f0c5cb050c697a2b209ea1a2862597c2b09769ba",
+      "name": "Дагестан HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d6df8b26696ff22e66f45505e797fcf92773188e",
+      "name": "Дагестан ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3b77f5cc6fec8d859a8782a555ab63acda64f4e8",
+      "name": "Днепр ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ea681f68acdcadf0f5704509727c4c2892c94e0a",
+      "name": "Дорожное",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8c2422795ac8507b7659a48a791fe9ecbadbb808",
+      "name": "Дорожное FM",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "296f984fecc541ab610a90d970e9e3bd7e926e6d",
+      "name": "Живи активно HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4fefcef8ea41fd7398f074d40a5eb5c5956d872f",
+      "name": "Загородный",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8feb1f7d1e9b8a27f164a4c5d3ca7f90b53240c5",
+      "name": "Загородный Int",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "13fc4c2d0f6ed27108ad4e3692e663fdd6cfdc0d",
+      "name": "Закон ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9a3f047061a53110ead7bf627daf8ee4ee6c6d21",
+      "name": "Зоо ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9b4394ac6f7bdbd1cc239f246b6232c30a360426",
+      "name": "Игра",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5573811985d121c916247347ad91396e5a795ee2",
+      "name": "Измаил ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3db8239eb26fdebd6bc83291a5e290cc893a6dae",
+      "name": "Кинеко",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "bc37bc915845cc552b5f02007eb242ba25fdbd25",
+      "name": "Краснодар ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f2abcd592cab128d2f0761a6ac11a07ea0347fd1",
+      "name": "Крик ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1fd903732b6e5fa3119e981f135f6788c2f284c3",
+      "name": "Криминальное HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "2f6a9b277de6c73bcea461843e840d9d09cb4328",
+      "name": "КРУГ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "78c02d88c84edca714a30ac831de56c8c62caf31",
+      "name": "Крым 24 HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3f30d280156eb635682c79ca58c3817389511048",
+      "name": "Курай (Уфа)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "39d238382d80349bc9d10774955cce1f6484d564",
+      "name": "Лапки Live",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f25dc0d469a5b7cf4260330b3516302c1a66b456",
+      "name": "Магнат",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b6e8ca5357fa23bbfc213d56f0a445439029e99b",
+      "name": "МАСОН ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1acf2f6cd87ab4493454998fd4864fdc7c289cc5",
+      "name": "Междуреченск 1 [HD]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d0487ee7b94b9926d8b5c9d00747ceee6be58da3",
+      "name": "Междуреченск 5 [HD]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b5af8700fbf4b9f2671ac451029bd6be95729e86",
+      "name": "Междуреченск 9 [FHD]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5acf612be38810258a052b812fa0035dccaa6f87",
+      "name": "Ми-Україна HD (UA)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "713bd1174dd57987de64acc99cbc4e7155b0b2d7",
+      "name": "Моя стихия HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6a65572b307b9994f6656dbc7493de4d0eabaeaf",
+      "name": "МТВ Волгоград",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f892f49cb5599a0d0b7e167ac6e9b5e54cf9511f",
+      "name": "МТРК",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3d231b2da4966eadfde53fc7bf651da04b724dbc",
+      "name": "Наша тема",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3378351fafe2717d5478f40067d7e2a2861db649",
+      "name": "НВК Саха",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "599efab7cbc8864ddcc189da95bfc80f7503296e",
+      "name": "НВК Саха (Якутия) +6",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3ddc9a3c1503f68640dcd85bb9aee15ddb59e547",
+      "name": "Ника ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "0051dcb7c9f39259fe775ba6c7d7302cf38800fb",
+      "name": "Новое Радио",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "978a12af3c5d2216d9be94b9aa7e19c23cfd161b",
+      "name": "Ноябрьск 1",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "80c4a49d2e116d5443f3b63f086614126cea9f13",
+      "name": "НТК",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "46da80cb12264d701e4a6660332d69ca3cb852f9",
+      "name": "НТК Коломия",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9cbb09d6f42a183f8c5e2b294bb3ee08610f4e69",
+      "name": "НТМ (Мордовия)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "36948509df3692d202bea2883610eee89f1f6798",
+      "name": "Пенза",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9a2135721f279f8e262e3fe6f056c364349c0e49",
+      "name": "Пловдивска Православна ТВ",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b0328b972df3ae63a836aba2d93aae10ebe08978",
+      "name": "Победа HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9f562087eed6f0e5447623ae3eb989e9ceb434db",
+      "name": "Поединок",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7a95a1e947aee4fee786b6851f631eb6a9c3668a",
+      "name": "Рада HD (UA)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "84239eda31ab6dba974829ee087742ae3119180f",
+      "name": "Радио 7",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "892e7c09635bc0b0f7c790670b853715a3c4dad2",
+      "name": "Радио Maximum",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "269648e118e8fe87596d88c92a8a1bebc35b91f7",
+      "name": "Радио Ваня",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "90b04f93d22b6e20392f12e3d87975769910fb3a",
+      "name": "Радио Родных Дорог",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "91fcb7cee92a2503b66cc55484772ddec5561a65",
+      "name": "Радость Моя",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e8697ce179c48aad25e9105760fbccc7d114ccd9",
+      "name": "Ретро FM",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f4254657d4568de55d56b4746b5c59d72165b987",
+      "name": "Русское Радио",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4ecc68e4b8a5c4e92335f131a31957afb5f37489",
+      "name": "Сапфир",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9d11eca503b840ebe7f9bb2c9b985c6709b2e131",
+      "name": "Соловьев.Live",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d47c7365f67b9b8169404e1c4d86fd698307fa15",
+      "name": "Страшное HD [RU]",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f8347cac0e2e9f9882c82c63d3c09bca239e4a24",
+      "name": "Сургут 86 (Сургут)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "94a5c731e4266aefa7408e7b256e1f8eff88279e",
+      "name": "Сургут 86 (Сургут)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "2bc0ebe9ad33c204d0335f6b3b6459ff9cf93eb1",
+      "name": "Сургут 86 HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3cb2633fa19ec048868c881a22562813dbad5792",
+      "name": "Тверь - Компьютерия 3",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3fa91a9f54dcf2f915a68c7213f03df413481d63",
+      "name": "Твое ТВ Юмор HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f5c1c6be112c66dd73c3b0623f080b1abec1846e",
+      "name": "Теледом",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6e96c2ce5edfd7ff2e743e17892e1a6ff228fe41",
+      "name": "Теледом HD",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5f02ac4b4ee8723560881172ad091a2a041e658e",
+      "name": "ТКР (Рязань)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "37f5f227436125cbed80096ce89c22f7ae52a4f0",
+      "name": "ТРК Круг (Одесса)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e23637817b64f3d18333db625f23e959f90d4dfd",
+      "name": "Туркменистан",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a5198957a433e027212e70acefd92766883ec072",
+      "name": "Хузур ТВ (Татарстан)",
+      "categories": [
+        "General TV"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9eb31bd34245c4bbe60f0fe6081f854b7d1dde52",
+      "name": "Ani [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c3aa52aab6bd48c3b79189410fbf716f2e4dd293",
+      "name": "BCU Kids 4K [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "535b288408b7c671bb1d5c292dd64beadf556ab9",
+      "name": "BCU Kids HD [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e2db1c6451aeff66756ae166cf507a0b2743b69a",
+      "name": "BCU Kids+ HD [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8bff31504247530c1be06395c11c38ecd1895964",
+      "name": "BCU Мультсериал [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6578fed493fdf327038e74d9d967888d3dbb9c2d",
+      "name": "Cartoon Network [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a54d3ec9d49487cb1e9102c74f341fec4cebd189",
+      "name": "Love Nature 4K [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4da0f57fb96330c7f6ad5f4bce0ba93038b628c3",
+      "name": "TiJi [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "572ab514fd41ab07558359a7ad595c5d62ea6beb",
+      "name": "ДЕТСКИЕ ПЕСЕНКИ",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5bfc90fb33d6046da53943364b3d68d0e19e4464",
+      "name": "Капитан Фантастика HD [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f4b3ebd911d97cb4edebd0d44486b1971fce2028",
+      "name": "Карусель HD",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "91e76c91cd9f0f53ef2494d3cd0280e3a5ce0f7b",
+      "name": "Русский детектив",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c0d8e40d726705eaa3c8e714e38babffd2dd18cb",
+      "name": "СТС Kids [RU]",
+      "categories": [
+        "Kids"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "07eadf7b1e15eb693b14d598d524be41129deca6",
+      "name": "5 канал Россия",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5034e60c57542baa63b5182985c75457c2a190e7",
+      "name": "ITV (Ровно)",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a1c98382013b2c2e52203319137e38b2cf6d84f5",
+      "name": "Анекдот ТВ",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "30ed25e99233ae63f7e10787c8806f74f52a437c",
+      "name": "В мире животных [RU]",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b1761f2c9b93601b85390b58c9dafacb0c9de4c7",
+      "name": "В мире животных HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "66e2f44bd0a7687a61f5cc4f03bcfc20a505057c",
+      "name": "Домашний [RU]",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c7c9e25f5511b34f3f0d06ccfd868f00b67d8e24",
+      "name": "Звезда HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5465da2dec81449bad27eae35b9b02adb9c2c46e",
+      "name": "НТВ +2",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "91ebd3ef1aa6e12964bf6800c8abd143d078047f",
+      "name": "НТВ +4",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "edc49d51aa2a92a7f073367eb5a82f0e906ac607",
+      "name": "НТВ +7",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3e0e6f6298a5bb36814bd7cdf17fe10d8a401383",
+      "name": "НТВ HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8199044f9845778d4498b842c77b4474f680598d",
+      "name": "НТВ HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c4d20e29581e7b86ee06b2158d8b1f5c7adf8c19",
+      "name": "НТВ Право",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6f71c4f32ea86791b3c9147281e74599c0b90775",
+      "name": "НТВ Право",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "efdd7d384c7dda21e1153f8180d87e85cbd43bda",
+      "name": "НТВ Стиль",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f3602986b8fcd8db0f2994e18b5b8b4b4b8c194a",
+      "name": "Первый Городской (Одесса)",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "40ad79862c47140070a0b9f0650c38ed92ed0f2e",
+      "name": "Первый Городской HD (Одеса)",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "262ff182446f49d4f7ffbdf0a85d90876713d376",
+      "name": "Первый канал HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "fa51e16c67e487bae7e441beeff80ea0a9fb1d5a",
+      "name": "Первый Космический HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "63be33ce0be40f5dcb6522d0e82335c993c3162c",
+      "name": "Первый Тульский",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7c8a38a0120bd3806589dd5fcc0b9317404c53ff",
+      "name": "Первый Тульский",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "90106a6dade0c088a1a8037d6a0110d083ea4478",
+      "name": "Первый Тульский HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b0badaae84171808f202715b2c8628d99001922a",
+      "name": "Радио Звезда",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "85ab53de740e9e3bd57956744201741244b4b4e6",
+      "name": "Рен ТВ HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c425c0993d0862d8b1a8212bc1405d3802d74cc9",
+      "name": "Сарафан",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5e06a45d6939341fb7427189245380086c1d63c7",
+      "name": "СТС [RU]",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d586953ebbdb28493eecd8d8e8527557a231201d",
+      "name": "СТС Love [RU]",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1538b44434351d23184ff02a7575f6a32b1efbc1",
+      "name": "ТВ Центр HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "cb210d72e945b65d842bb43dfe39af14d6d80897",
+      "name": "ТНТ HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "caa3dad746d80a887e8a259f1c7c2eead749094b",
+      "name": "ТНТ HD [RU]",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6b40b2e115adc849683f48885973b3b766c4e3b7",
+      "name": "ТНТ4 HD",
+      "categories": [
+        "Main / entertainment"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d67f201bfdc47d376b6195d50a3ac3ee231a92a5",
+      "name": ".black [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ed6a12719fbc9c9b38c2ce69c065a84f3a9b42e6",
+      "name": ".sci-fi [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5b1f4a0fb8abc134de4692179b55e4008f0e5e82",
+      "name": "Amedia 1 [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "bfb6b4b7809b0852e6c2ce6fdfa60794dcc089ac",
+      "name": "Amedia 2 [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1b74777f3b2121d067457fc554beb5e1c26b6cd8",
+      "name": "Amedia Hit [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5988dc4ef60bf2f77939026578ac80771f2938c2",
+      "name": "Amedia premium HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3c679a39456838ea8abc77b288c95df2b7a3f45d",
+      "name": "BCU Action HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "07d24566226c5851b9c3a3235e3451854d6baeac",
+      "name": "BCU Catastrophe HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ed699504c5010cab9046530306960e998a92f5e6",
+      "name": "BCU Cinema HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4d6232def7e751c47eb44a017021055e8362b54a",
+      "name": "BCU Cinema+ HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "41e81ad4d12bf52b23e58c4c3fda62bc8ba1bbb5",
+      "name": "BCU Cosmo HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "2814982beb7bb4bd74ad2f8c721ba4bcf7e93a04",
+      "name": "BCU Filmystic HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "57401c50a256f68da4bc9ebe9965e2f12a9d20e2",
+      "name": "BCU Kinorating HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9cd5a5ee3d83b36cd5dd36dbc912e37531df482b",
+      "name": "BCU Kinozakaz HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "22da1ac893c3daf4035261c84e828c8020648187",
+      "name": "BCU Reality HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7222fcd5c4efe1f4beee535acac83fc195bc51d3",
+      "name": "BCU Survival HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6c82a952053419ef358907fc2fc52151626be0b7",
+      "name": "BCU Ultra 4K [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "122b81e6c37b49a37c3b1984efaf5626371d5df5",
+      "name": "BCU Кинозал Premiere 1 HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d488e696aba7b6a2d3a8977d762bcf4eee1bfd07",
+      "name": "BCU Кинозал Premiere 2 HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ffa797e65b8307a13b2805284e28295884c7e7e1",
+      "name": "BCU Кинозал Premiere 3 HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "59623cb797c031a5aa4922eb219851547cb346b0",
+      "name": "BCU Кинозал СССР HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "00d0649880b17050d8a9ed559fc824f98fd578be",
+      "name": "CineMan [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "21f0299cce733ec3a481135553de468440b3630f",
+      "name": "CineMan Top [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "36bd5c1fdf09e5e92aa68cc642ae2d4db6694526",
+      "name": "Fox Life HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3cacfef48b11ea2a81282c4b49b3eac4d7cce501",
+      "name": "Hollywood HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "29ad3f7c4ca3d6bc8eab6a8a480a030179502872",
+      "name": "Kronehit TV HD (Австрия)",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ae0d6d703ef80198263a1a868740cf059eac4e9e",
+      "name": "TV1000 [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "05a7dd3bf60e16ed1674cb437e1e00084392285e",
+      "name": "TV1000 Action [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f8d38c09a74612b9fabf0206cbd28bc11d6bc27d",
+      "name": "TV1000 World Kino [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "af4baf7f76a3057eeea815c90747860e9fec488a",
+      "name": "TV1000 Русское кино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6c76dccd15ff935fb1442223529d1aecc8f515d8",
+      "name": "Ultra HD Cinema [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "48fb5f1c5143d7365b1d958b590b46a6b0f6e4b7",
+      "name": "Universmotri.ru",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8c7b8be6682d84e033352724243719378c3e1540",
+      "name": "VIP Comedy [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d83992b759e6227f7cc9a20e4e4dae1b58e645c8",
+      "name": "VIP Megahit [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "d13dd140058b7a528959e2b709aca4111b7cc076",
+      "name": "VIP Serial [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "66562f500ca5c37c614b73f3b4cf099e7cef600a",
+      "name": "Арсенал HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7cf9a5935adc526cab260a6a561af7d6fe34f640",
+      "name": "Арсенал HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8fc9c2bbb4f2a150858e7dd695bd2ead94bccbb0",
+      "name": "Дом Кино",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4403739564a9b19055786e9844ea48147b3f930b",
+      "name": "Дом кино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c2877f4320f2029a59f2121525280c539fb1b9e9",
+      "name": "Дом кино премиум HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "67cf1b59347125a57a5ea62844a6b77075a3d9dd",
+      "name": "Дорама [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "cda16e6d488958942dcd9cd96284c0910dc29cce",
+      "name": "Еврокино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "28ca0f5e5e058a2eda74f7c1595022f2914af123",
+      "name": "ИНДИЙСКОЕ КИНО [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e5237a95b81013a89657d9306b0a27fa7e3c9a36",
+      "name": "Камеди",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e19b0de31cf12cd8d3358120c97c2f60cf67413a",
+      "name": "Кино 1 International",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "038b448c810cad19a2a9e615d94696a23141e379",
+      "name": "КИНО UHD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "aeb66589dcdbf45061b76eb52ed29ea8297e8e21",
+      "name": "КИНО ТВ [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "dfb83e3ff3c570ba7346641c827d89bd472a18a2",
+      "name": "Кинокомедия [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3dba401ca5f2508ddfa955333e233d40d7f3572e",
+      "name": "Киномикс [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "94ed8b55a5e30f9ce93b018c80fba3c0a29a3ce6",
+      "name": "Кинопремьера HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b2314014f5b3c51ed75dc5066260b5134fa4d5a6",
+      "name": "КиноСат [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f5302ed56cf6af61378b2527524398558d9cddde",
+      "name": "КИНОСВИДАНИЕ [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e177586ae336f410e95e784348e4a1f7a82e0952",
+      "name": "Киносемья [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f4fbf1c1f58b77f1343675b0aeb7b1c22feebbbd",
+      "name": "КИНОСЕРИЯ [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "fd386c089ec9cc7d1d75ef5d59cf2199211515e7",
+      "name": "Киноужас [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f1fe45c8d5f58301c74dde7acaf4db13e497b586",
+      "name": "Кинохит [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "bc2bb67354f708f7569dc46c4b7e64775f4d8f25",
+      "name": "КОМЕДИИ",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5efa52814a8ed2eea63efe516e531654d6812b98",
+      "name": "Комедийное HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "187ebd7291cc9402783977b1fae6c6785b0ccded",
+      "name": "Комедия",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "0c784981e44a7f7813320cc0a1274ee267c86973",
+      "name": "Краснодар HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ed833df0a763fa26f180acac44634eb4c3918d86",
+      "name": "Любимое кино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "26491abeef0cc9d0646bb8de880fe73d5ca285af",
+      "name": "Мужское кино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "db273b92ddc0468a188e6c79061b0dfe2733b1c3",
+      "name": "Наш Кинопоказ HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e95acdc6fab081579e57ab2597741e02dcdfa435",
+      "name": "Наше крутое HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c19410106243ea2a8f8a6fa7a2d69d9ed735d3c1",
+      "name": "Наше любимое HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "646e1bd5cccfef3d0926eee34eb3fd7e01430507",
+      "name": "Наше Мужское HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ae38625cca3cae6873509ba05b99aa1af5ec0f4e",
+      "name": "Наше новое кино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c3ecb699036f82321078715962e5117dcd497177",
+      "name": "Неизвестная Россия",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "acec2790bb392ffc5a46f0dce895d7633d3b30bb",
+      "name": "НТВ Сериал",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4419e27b1f86679b2741e2f0d096922b05c00993",
+      "name": "НТВ Сериал [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "cba258c3bf3e4d7ab092e56979c7ab1080c8e872",
+      "name": "НТВ Хит",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f9cad853d220c9d7c3ec88ad65681a611b8ec280",
+      "name": "НТВ ХИТ [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "26ef25d413eb0eb89d4fea252f756dc86984e595",
+      "name": "НТС (Севастополь)",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e6e11bb4132d43be10779d622d29a9c74a111682",
+      "name": "ОСН",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "739d96a38f6e3329d656f54b6b2ff626261a30c4",
+      "name": "Остросюжетное HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6f294641e0d31c8c09e11a79bde0e2b2a28fb4f5",
+      "name": "Остросюжетное HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "52cec35c868eb73f2e37e47372e08488b9efc254",
+      "name": "ОТР HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4bf6e4511111ef5f8946c75ff85d3591a809f131",
+      "name": "Премиальное HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b03c4f3052900aea3aefe9078a20cb260a8b58d5",
+      "name": "Про Любовь HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "19bf6faf7257fb5db419008750d80ab4b693981e",
+      "name": "Романтичное [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8d2db4b452c293bdab198ab4e090cda4e6815a9d",
+      "name": "Романтичное HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "c33dc2a170db91a6b0c8bb1f9583b008122cdf8c",
+      "name": "Русская комедия [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e67e0a1549559a73513af39eb30e2a297be32478",
+      "name": "Русский бестселлер",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3b35986d4455f25cc8a28d666bb2ca8b638986de",
+      "name": "Русский Бестселлер [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9f476ff8038d54604d17b15e25e57a041372cde1",
+      "name": "Русский иллюзион [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "76a1b5c9092b40d06083a41aa7ec493e2d286823",
+      "name": "Русский роман",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "732512bfebd9b4d53a2f5ad53dcc0e84f335b15f",
+      "name": "Советская киноклассика",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "26bfbbcca6d005fc669a5894636906c1bf99fa65",
+      "name": "Союз",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "29d45e6173b48800071bf98909374ea1c9e29dee",
+      "name": "Союз",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "505d4c6259acfea0ee5d9b1f26f7badd447f69f6",
+      "name": "Феникс Плюс Кино [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "939fa4032f5d8f2a4d0a73e551f61ece1295caba",
+      "name": "ХИТ FM",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "f71f5c7636b1c5d0c2cc24f59418c8087ee052d7",
+      "name": "Хит HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "3eb0fde3eb9b432b6a978742e73dccf4ec0c5b5d",
+      "name": "Хит HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "1776f062d319ac411709aefe03963880ad8d15b9",
+      "name": "Шокирующее HD",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a4d2d63c562696b5ef7731efb7c2df74d9183700",
+      "name": "Шокирующее HD [RU]",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "fffe22e6c9b2726c4cbf1f323966b7d2ce7970e8",
+      "name": "Ювелирочка",
+      "categories": [
+        "Movies & series"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "29dc5b990bbcf66b7466a7a7a13df3bf7e29c30a",
+      "name": "1HD [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "32c2ea9b766da382ee892dae57871b3dd1e8641b",
+      "name": "Bridge HD [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a974f823c50c813b16e60baf079828f6b532cea6",
+      "name": "Bridge TV Русский хит",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "22d244fd0b35eef9d8ffd8ba5de571a07da349ef",
+      "name": "Bridge TV Фрэш",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a5149234466b95643eec346ffbd24bc71c64e3d6",
+      "name": "MusicBox RU [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "2302f4b9327232b91a434658c24a506c88bc55f0",
+      "name": "RU.TV [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8bcf5f98c0325336293c0adbe721a4b7b7dbb5c3",
+      "name": "Жара",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "0f777acf2def9b2c0ae254041796fbae5ba60501",
+      "name": "Жара [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b3e283bfb76be0f493b4cfc3095a451c14a19ab9",
+      "name": "Жара HD",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e72eb5bd621666fdcb1cf7689ce9a1f66fe20c22",
+      "name": "Ля-минор [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e069ff636653c3291a8edc2fabdb7770296ad267",
+      "name": "Матур ТВ HD",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7b3b8c63190b7bf8e6598317628edf67d3ad7075",
+      "name": "Матур ТВ HD",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4944b9f070d6c29e3bc055478dbc3dda1e0849ae",
+      "name": "Матур ТВ HD",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "fec8b98c613703b0727321e8f7121a120c2adcbf",
+      "name": "МузСоюз",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "295f4d9f36bc4d19f3364e33cc73fd917312276a",
+      "name": "МузСоюз",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b3b4db298ea99d1040c94783fce478fd6377bfd0",
+      "name": "Музыка 2 International",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "489444617cbb759ccbe1dd1cde684a00082822b8",
+      "name": "Музыка 2 International",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "8922e2a921a472f0ae38a8c901e9f7ff8a02acec",
+      "name": "Музыка кино International",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "346659573ecf8c0944338091afdcbf6c104de969",
+      "name": "Музыка Кино International",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4308d30a3e8a7bc83e1f081f565371120c3fb6b3",
+      "name": "Ностальгия [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "27691c7ebf38adb39a9c6d4d5c9c18c93a2d316a",
+      "name": "Страна FM TV",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "347126177d806d4578b249807200e71db6470b63",
+      "name": "ТНТ-Music [RU]",
+      "categories": [
+        "Music"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "837edb9f5dab770965ddbd1b1f9f1ef55305d10d",
+      "name": "EuroNews [RU]",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "73c948591af73b8f58c6eae43bc532da838da48b",
+      "name": "Известия",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "b67c1861d42777f8d0aea96bb165172bdb02d436",
+      "name": "МИР 24",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "66736987d0128bd71db21f59df23e7ff8bfc9225",
+      "name": "РБК",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "ce99309dfa746fb40df3b09ce437a120a7158218",
+      "name": "РБК",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "5bc2e875ed864225fb433730dd0649bdd24c2a2c",
+      "name": "РБК",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "56c3589e346e58e27209e75284b9545cd98a8aa2",
+      "name": "Россия 24 (Ульяновск)",
+      "categories": [
+        "News"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "70f79866eab0801fb30778f9cd8e179a23b3cc6f",
+      "name": "11 канал Пенза",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "41e52cae5fbab933f209b7664a1bef895c761072",
+      "name": "86 канал (Сургут) +2",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9a27fe164a2eed27a227d61baaef5e589a504345",
+      "name": "Архыз 24",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9aa0d066b61b281d33efe3716e3b97c0924d5975",
+      "name": "Астрахань.Ru TV",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "6842eaf5b95dc1d1dace7e176a1589980dca4da9",
+      "name": "Астрахань.Ru TV",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "9891445c1aeac972abcfd77ec765253e4aa112e7",
+      "name": "Астрахань.Ru TV",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "e917f981e82ee0fb5b1459d87686dd1bbbae9300",
+      "name": "Евразия (Орск)",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a50fb764a906f16a1b46778422e83d61f34f89d5",
+      "name": "МТВ (Волгоград)",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4b7237f2e654d6c1e03ece1d2fffc249e0324ae6",
+      "name": "Наша сибирь 4K [RU]",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "4515e320363b80cd34e8ff87735729a894452588",
+      "name": "НТМ",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "a659e7988c2e0ba369b9aa580acb6ac6bd3b0cb4",
+      "name": "С1 (Сургут) +2",
+      "categories": [
+        "Regional"
+      ],
+      "language": "rus"
+    }
+  ]
+}
