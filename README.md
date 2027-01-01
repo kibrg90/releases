@@ -33,7 +33,8 @@ adb install -r acelink-10.apk
 ## Channel packs
 
 In AceLink or the Web Manager, open **Sources → Import channel pack** and paste the link
-for the pack you want. The full pack includes all three languages.
+for the pack you want. The full pack includes all three languages;
+Sports is a separate pack, with logos and TV guide already set.
 
 | Raw JSON | Channels |
 |---|---:|
@@ -41,6 +42,7 @@ for the pack you want. The full pack includes all three languages.
 | [Armenian](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-armenian.json) | 5 |
 | [English](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-english.json) | 44 |
 | [Russian](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-russian.json) | 308 |
+| [Sports](https://raw.githubusercontent.com/kibrg90/releases/main/acelink/samples/acelink-channel-pack-sports.json) | 26 |
 
 ## 📦 Sample library backup
 

@@ -1,6 +1,6 @@
 {
     "version": 2,
-    "exportedAt": 1796701693573,
+    "exportedAt": 1798839711936,
     "appVersion": "0.3.2",
     "settings": {
         "engineHost": "127.0.0.1",
@@ -91,6 +91,72 @@
             "uri": "acestream://4b4907de51ec11087d4bed5876f2a0c68264f442",
             "driverType": "DIRECT_LINK",
             "lastScraped": 1796569925612
+        },
+        {
+            "label": "Sky Sports Football",
+            "uri": "acestream://8dbe2d515e9131fa311353537736f8c94be9b26d",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "Sky Sports+",
+            "uri": "acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "TNT Sports 2",
+            "uri": "acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "TNT Sports 3",
+            "uri": "acestream://5f966c123759de46dff29c379266b7a403452033",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "Premier Sports 1",
+            "uri": "acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "FOX Sports 1",
+            "uri": "acestream://c9c062941fbecb16ce29437f346ea7177d720898",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "FOX Sports 2",
+            "uri": "acestream://cba8d369eac629b577750edb90370cd1c5fb03b7",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "NBA TV",
+            "uri": "acestream://e72d03fb9694164317260f684470be9ab781ed95",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "Матч! Арена",
+            "uri": "acestream://a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "Матч! Страна",
+            "uri": "acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
+        },
+        {
+            "label": "Футбол",
+            "uri": "acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+            "driverType": "DIRECT_LINK",
+            "lastScraped": 1798839711936
         }
     ],
     "channels": [
@@ -275,6 +341,138 @@
             "isFavorite": false,
             "totalWatchedMs": 4599,
             "lastPlayedAt": 1796693390809
+        },
+        {
+            "id": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+            "name": "Sky Sports Football",
+            "group": "Sports",
+            "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
+            "tvgId": null,
+            "sourceUri": "acestream://8dbe2d515e9131fa311353537736f8c94be9b26d",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+            "name": "Sky Sports+",
+            "group": "Sports",
+            "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
+            "tvgId": null,
+            "sourceUri": "acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+            "name": "TNT Sports 2",
+            "group": "Sports",
+            "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
+            "tvgId": null,
+            "sourceUri": "acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "5f966c123759de46dff29c379266b7a403452033",
+            "name": "TNT Sports 3",
+            "group": "Sports",
+            "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
+            "tvgId": null,
+            "sourceUri": "acestream://5f966c123759de46dff29c379266b7a403452033",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+            "name": "Premier Sports 1",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/eOybZMU.png",
+            "tvgId": null,
+            "sourceUri": "acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "c9c062941fbecb16ce29437f346ea7177d720898",
+            "name": "FOX Sports 1",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/O9BapV9.png",
+            "tvgId": null,
+            "sourceUri": "acestream://c9c062941fbecb16ce29437f346ea7177d720898",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "cba8d369eac629b577750edb90370cd1c5fb03b7",
+            "name": "FOX Sports 2",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/LHtxKI8.png",
+            "tvgId": null,
+            "sourceUri": "acestream://cba8d369eac629b577750edb90370cd1c5fb03b7",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "e72d03fb9694164317260f684470be9ab781ed95",
+            "name": "NBA TV",
+            "group": "Sports",
+            "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-us.png?raw=true",
+            "tvgId": null,
+            "sourceUri": "acestream://e72d03fb9694164317260f684470be9ab781ed95",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+            "name": "Матч! Арена",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/udTzwzu.png",
+            "tvgId": null,
+            "sourceUri": "acestream://a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+            "name": "Матч! Страна",
+            "group": "Sports",
+            "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/russia/match-strana-ru.png?raw=true",
+            "tvgId": null,
+            "sourceUri": "acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
+        },
+        {
+            "id": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+            "name": "Футбол",
+            "group": "Sports",
+            "logoUrl": "https://i.imgur.com/pEuaZVx.png",
+            "tvgId": null,
+            "sourceUri": "acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+            "backupIds": [],
+            "isFavorite": false,
+            "totalWatchedMs": 0,
+            "lastPlayedAt": null
         }
     ],
     "epgLinks": [
@@ -511,6 +709,249 @@
             "state": "CONFIRMED",
             "rank": 0,
             "confidence": "EXACT"
+        },
+        {
+            "channelId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+            "providerId": "sky",
+            "externalId": "3843",
+            "guideName": "Sky Sports Football",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+            "providerId": "file:epgshare",
+            "externalId": "Sky.Sports.Football.HD.ie",
+            "guideName": "Sky Sports Football HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+            "providerId": "epgpw",
+            "externalId": "5791",
+            "guideName": "Sky Sports Football HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+            "providerId": "sky",
+            "externalId": "3839",
+            "guideName": "Sky Sports+",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+            "providerId": "file:epgshare",
+            "externalId": "Sky.Sports.Plus.HD.ie",
+            "guideName": "Sky Sports Plus HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+            "providerId": "epgpw",
+            "externalId": "412959",
+            "guideName": "Sky Sports + [UK]",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+            "providerId": "sky",
+            "externalId": "3627",
+            "guideName": "TNT Sports 2",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+            "providerId": "file:epgshare",
+            "externalId": "TNT.Sports.2.HD.ie",
+            "guideName": "TNT Sports 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+            "providerId": "epgpw",
+            "externalId": "400480",
+            "guideName": "TNT Sports 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "5f966c123759de46dff29c379266b7a403452033",
+            "providerId": "sky",
+            "externalId": "3629",
+            "guideName": "TNT Sports 3",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "5f966c123759de46dff29c379266b7a403452033",
+            "providerId": "file:epgshare",
+            "externalId": "TNT.Sports.3.HD.ie",
+            "guideName": "TNT Sports 3 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "5f966c123759de46dff29c379266b7a403452033",
+            "providerId": "epgpw",
+            "externalId": "400479",
+            "guideName": "TNT Sports 3 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+            "providerId": "sky",
+            "externalId": "1192",
+            "guideName": "Premier Sports 1",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+            "providerId": "file:epgshare",
+            "externalId": "Premier.Sports.1.HD.ie",
+            "guideName": "Premier Sports 1 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+            "providerId": "epgpw",
+            "externalId": "219100",
+            "guideName": "Premier Sports 1 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "c9c062941fbecb16ce29437f346ea7177d720898",
+            "providerId": "epgpw",
+            "externalId": "465291",
+            "guideName": "FS1 Fox Sports 1 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "cba8d369eac629b577750edb90370cd1c5fb03b7",
+            "providerId": "epgpw",
+            "externalId": "465355",
+            "guideName": "FS2 Fox Sports 2 HD",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "e72d03fb9694164317260f684470be9ab781ed95",
+            "providerId": "epgpw",
+            "externalId": "407563",
+            "guideName": "NBA TV [US]",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+            "providerId": "matchtv",
+            "externalId": "arena",
+            "guideName": "Матч! Арена | М! Максимум",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+            "providerId": "file:programtv",
+            "externalId": "1667",
+            "guideName": "Матч! Арена",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+            "providerId": "epgpw",
+            "externalId": "6273",
+            "guideName": "Матч! Арена",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+            "providerId": "matchtv",
+            "externalId": "strana",
+            "guideName": "Матч! Страна",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+            "providerId": "file:programtv",
+            "externalId": "1960",
+            "guideName": "Матч! Страна",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+            "providerId": "file:openepg-ru",
+            "externalId": "MatchStrana.ru",
+            "guideName": "Матч! Страна.ru",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+            "providerId": "file:programtv",
+            "externalId": "328",
+            "guideName": "Футбол",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+            "providerId": "file:openepg-ru",
+            "externalId": "Football.ru",
+            "guideName": "Футбол.ru",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
+        },
+        {
+            "channelId": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+            "providerId": "epgpw",
+            "externalId": "7573",
+            "guideName": "Футбол",
+            "state": "CONFIRMED",
+            "rank": 0,
+            "confidence": "IDENTITY"
         }
     ]
 }

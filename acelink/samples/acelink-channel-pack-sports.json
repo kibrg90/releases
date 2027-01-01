@@ -1,0 +1,618 @@
+{
+  "format": "acelink-channel-pack",
+  "version": 1,
+  "name": "Haik's channels (Sports)",
+  "description": "Sport channels checked live on 2027-01-01, with logos and TV guide.",
+  "author": "Haik",
+  "createdAt": "2027-01-01T00:00:00Z",
+  "channels": [
+    {
+      "id": "4b4907de51ec11087d4bed5876f2a0c68264f442",
+      "name": "ESPN",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/espn-us.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "US",
+      "guides": [
+        {
+          "providerId": "epgpw",
+          "externalId": "408636",
+          "guideName": "ESPN [US]"
+        }
+      ]
+    },
+    {
+      "id": "c9c062941fbecb16ce29437f346ea7177d720898",
+      "name": "FOX Sports 1",
+      "logoUrl": "https://i.imgur.com/O9BapV9.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "US",
+      "guides": [
+        {
+          "providerId": "epgpw",
+          "externalId": "465291",
+          "guideName": "FS1 Fox Sports 1 HD"
+        }
+      ]
+    },
+    {
+      "id": "cba8d369eac629b577750edb90370cd1c5fb03b7",
+      "name": "FOX Sports 2",
+      "logoUrl": "https://i.imgur.com/LHtxKI8.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "US",
+      "guides": [
+        {
+          "providerId": "epgpw",
+          "externalId": "465355",
+          "guideName": "FS2 Fox Sports 2 HD"
+        }
+      ]
+    },
+    {
+      "id": "e72d03fb9694164317260f684470be9ab781ed95",
+      "name": "NBA TV",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-us.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "US",
+      "guides": [
+        {
+          "providerId": "epgpw",
+          "externalId": "407563",
+          "guideName": "NBA TV [US]"
+        }
+      ]
+    },
+    {
+      "id": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+      "name": "Premier Sports 1",
+      "logoUrl": "https://i.imgur.com/eOybZMU.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "1192",
+          "guideName": "Premier Sports 1"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "Premier.Sports.1.HD.ie",
+          "guideName": "Premier Sports 1 HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "219100",
+          "guideName": "Premier Sports 1 HD"
+        }
+      ]
+    },
+    {
+      "id": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+      "name": "Premier Sports 2",
+      "logoUrl": "https://i.imgur.com/Fx1n84p.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "1193",
+          "guideName": "Premier Sports 2"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "Premier.Sports.2.HD.ie",
+          "guideName": "Premier Sports 2 HD"
+        }
+      ]
+    },
+    {
+      "id": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+      "name": "Sky Sports Football",
+      "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "3843",
+          "guideName": "Sky Sports Football"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "Sky.Sports.Football.HD.ie",
+          "guideName": "Sky Sports Football HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "5791",
+          "guideName": "Sky Sports Football HD"
+        }
+      ]
+    },
+    {
+      "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+      "name": "Sky Sports Main Event",
+      "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "1701",
+          "guideName": "Sky Sports Main Event"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "Sky.Sports.Main.Event.HD.ie",
+          "guideName": "Sky Sports Main Event HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "7673",
+          "guideName": "Sky Sports Main Event HD"
+        }
+      ]
+    },
+    {
+      "id": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+      "name": "Sky Sports Premier League",
+      "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "1096",
+          "guideName": "Sky Sports Premier League"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "Sky.Sports.Premier.League.HD.ie",
+          "guideName": "Sky Sports Premier League HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "6958",
+          "guideName": "Sky Sports Premier League HD"
+        }
+      ]
+    },
+    {
+      "id": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+      "name": "Sky Sports+",
+      "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "3839",
+          "guideName": "Sky Sports+"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "Sky.Sports.Plus.HD.ie",
+          "guideName": "Sky Sports Plus HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "412959",
+          "guideName": "Sky Sports + [UK]"
+        }
+      ]
+    },
+    {
+      "id": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+      "name": "TNT Sports 1",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "1120",
+          "guideName": "TNT Sports 1"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "TNT.Sports.1.HD.ie",
+          "guideName": "TNT Sports 1 HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "400477",
+          "guideName": "TNT Sports 1 HD"
+        }
+      ]
+    },
+    {
+      "id": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+      "name": "TNT Sports 2",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "3627",
+          "guideName": "TNT Sports 2"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "TNT.Sports.2.HD.ie",
+          "guideName": "TNT Sports 2 HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "400480",
+          "guideName": "TNT Sports 2 HD"
+        }
+      ]
+    },
+    {
+      "id": "5f966c123759de46dff29c379266b7a403452033",
+      "name": "TNT Sports 3",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "3629",
+          "guideName": "TNT Sports 3"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "TNT.Sports.3.HD.ie",
+          "guideName": "TNT Sports 3 HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "400479",
+          "guideName": "TNT Sports 3 HD"
+        }
+      ]
+    },
+    {
+      "id": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+      "name": "TNT Sports 4",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "eng",
+      "country": "GB",
+      "guides": [
+        {
+          "providerId": "sky",
+          "externalId": "4040",
+          "guideName": "TNT Sports 4"
+        },
+        {
+          "providerId": "file:epgshare",
+          "externalId": "TNT.Sports.4.HD.ie",
+          "guideName": "TNT Sports 4 HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "400478",
+          "guideName": "TNT Sports 4 HD"
+        }
+      ]
+    },
+    {
+      "id": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+      "name": "Eurosport 2",
+      "logoUrl": "https://i.imgur.com/f56dHgR.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "magticom",
+          "externalId": "217",
+          "guideName": "Eurosport 2 HD"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "44879",
+          "guideName": "Eurosport 2"
+        }
+      ]
+    },
+    {
+      "id": "bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
+      "name": "Pimple TV",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+      "name": "Setanta Sports 1",
+      "logoUrl": "https://i.imgur.com/8ANUZAu.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "KZ",
+      "guides": [
+        {
+          "providerId": "epgpw",
+          "externalId": "62227",
+          "guideName": "Setanta Sports 1 KZ"
+        }
+      ]
+    },
+    {
+      "id": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+      "name": "Setanta Sports 2",
+      "logoUrl": "https://i.imgur.com/NOBACb6.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "KZ",
+      "guides": [
+        {
+          "providerId": "epgpw",
+          "externalId": "62234",
+          "guideName": "Setanta Sports 2 KZ"
+        }
+      ]
+    },
+    {
+      "id": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+      "name": "Матч! Арена",
+      "logoUrl": "https://i.imgur.com/udTzwzu.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "arena",
+          "guideName": "Матч! Арена | М! Максимум"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1667",
+          "guideName": "Матч! Арена"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "6273",
+          "guideName": "Матч! Арена"
+        }
+      ]
+    },
+    {
+      "id": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+      "name": "Матч! Премьер",
+      "logoUrl": "https://i.imgur.com/GQPyHYK.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "premier",
+          "guideName": "Матч Премьер"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1861",
+          "guideName": "Матч Премьер"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "6208",
+          "guideName": "Матч Премьер"
+        }
+      ]
+    },
+    {
+      "id": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+      "name": "Матч! Страна",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/russia/match-strana-ru.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "strana",
+          "guideName": "Матч! Страна"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1960",
+          "guideName": "Матч! Страна"
+        },
+        {
+          "providerId": "file:openepg-ru",
+          "externalId": "MatchStrana.ru",
+          "guideName": "Матч! Страна.ru"
+        }
+      ]
+    },
+    {
+      "id": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+      "name": "Матч! ТВ",
+      "logoUrl": "https://github.com/tv-logo/tv-logos/blob/main/countries/russia/match-ru.png?raw=true",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "matchtv",
+          "guideName": "Матч ТВ"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1593",
+          "guideName": "Матч!"
+        }
+      ]
+    },
+    {
+      "id": "b28db77c5084da7993395d77df96c30bb134f0a9",
+      "name": "Матч! Футбол 1",
+      "logoUrl": "https://i.imgur.com/XS2BB02.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "futbol-1",
+          "guideName": "Футбол 1 | М! Максимум"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1043",
+          "guideName": "Матч! Футбол 1"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "6152",
+          "guideName": "Матч! Футбол 1"
+        }
+      ]
+    },
+    {
+      "id": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+      "name": "Матч! Футбол 2",
+      "logoUrl": "https://i.imgur.com/WhdGfSo.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "futbol-2",
+          "guideName": "Футбол 2 | М! Максимум"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1042",
+          "guideName": "Матч! Футбол 2"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "6150",
+          "guideName": "Матч! Футбол 2"
+        }
+      ]
+    },
+    {
+      "id": "b6baa046075d82da300fc1b16de96067a8b9540e",
+      "name": "Матч! Футбол 3",
+      "logoUrl": "https://i.imgur.com/P2ReH1u.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "matchtv",
+          "externalId": "futbol-3",
+          "guideName": "Футбол 3 | М! Максимум"
+        },
+        {
+          "providerId": "file:programtv",
+          "externalId": "1039",
+          "guideName": "Матч! Футбол 3"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "6151",
+          "guideName": "Матч! Футбол 3"
+        }
+      ]
+    },
+    {
+      "id": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+      "name": "Футбол",
+      "logoUrl": "https://i.imgur.com/pEuaZVx.png",
+      "categories": [
+        "Sports"
+      ],
+      "language": "rus",
+      "country": "RU",
+      "guides": [
+        {
+          "providerId": "file:programtv",
+          "externalId": "328",
+          "guideName": "Футбол"
+        },
+        {
+          "providerId": "file:openepg-ru",
+          "externalId": "Football.ru",
+          "guideName": "Футбол.ru"
+        },
+        {
+          "providerId": "epgpw",
+          "externalId": "7573",
+          "guideName": "Футбол"
+        }
+      ]
+    }
+  ]
+}
