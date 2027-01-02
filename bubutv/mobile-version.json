@@ -1,9 +1,9 @@
 {
-    "versionCode":  33,
-    "versionName":  "1.32",
-    "apkUrl":  "https://github.com/kibrg90/releases/releases/download/bubutv-v1.47/bubutv-mobile-33.apk",
-    "sha256":  "7250262085dbf99243f871a3a902f14c7a7914d9e41e1d4bccd174a303082830",
-    "sizeBytes":  3025933,
-    "publishedAt":  "2026-12-25T17:20:10Z",
-    "notes":  "Playback times no longer touch the seek bar\u0027s focus ring. Phone: change each child\u0027s avatar under Setup, Child profiles."
+  "versionCode": 33,
+  "versionName": "1.32",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/bubutv-v1.48/bubutv-mobile-33.apk",
+  "sha256": "4e039cc0e2dbda91523714a6c24d3926120f56588d126cf81b4ede30f61dfea3",
+  "sizeBytes": 3025933,
+  "publishedAt": "2027-01-02T18:58:22Z",
+  "notes": "Fixed episodes appearing twice and playing twice in a row. The TV rescans the library once after this update and merges the duplicates, keeping watch history."
 }
