@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "0.5.1",
-  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.5.1/acelink-25.apk",
-  "sha256": "77cf9f0dfb28dd6a1c8c69477551d575f1fb5ed9ae4bdbaaaffca9a7a137bfb6",
-  "sizeBytes": 6380707,
-  "publishedAt": "2027-01-01T18:14:13Z",
-  "notes": "Fixes the app closing by itself with the TV guide on (Android 9 TVs), and the crash after turning on the Web Manager."
+  "versionCode": 26,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/kibrg90/releases/releases/download/acelink-v0.6.0/acelink-26.apk",
+  "sha256": "e097a7713ac47980089e38e79bf0f1d31133cbd5f94c86b58745343cb19244c8",
+  "sizeBytes": 6382531,
+  "publishedAt": "2027-01-02T05:54:32Z",
+  "notes": "New: archive channels you don't need now and restore them any time. Manage channels is now Channels, with Active and Archived tabs, also in the Web Manager."
 }
